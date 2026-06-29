@@ -1,0 +1,6 @@
+{
+  "name": "L'Observateur",
+  "description": "A secretive gossip journal profiling the elite students of a prestigious boarding school in Quebec.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
